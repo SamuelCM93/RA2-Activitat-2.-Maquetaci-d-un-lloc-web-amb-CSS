@@ -1,0 +1,179 @@
+/* =========================================================
+   Rutes Verdes — Full d'estils
+   Alumne/a: ______________________
+   ========================================================= */
+
+/* ---------- Estils generals ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: normal;
+  color: #333333;
+  background-color: #f2f2f2;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Capçalera i menú (Flexbox) ---------- */
+.capcalera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  height: 80px;
+  padding: 0 40px;
+  background-color: #ffffff;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2f6b47;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #333333;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  color: #ffffff;
+  background-color: #2f6b47;
+}
+
+/* ---------- Banner ---------- */
+.banner {
+  padding: 60px 20px;
+  text-align: center;
+  color: #ffffff;
+  background-color: #2f6b47;
+}
+
+.banner h1 {
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+
+.banner p {
+  font-size: 20px;
+}
+
+/* ---------- Contingut ---------- */
+.contingut {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.contingut h2 {
+  margin-bottom: 30px;
+  font-size: 30px;
+  text-align: center;
+}
+
+/* ---------- Targetes (Grid) ---------- */
+.targetes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.targeta {
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+}
+
+.targeta img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.targeta h3 {
+  margin: 15px 0 10px;
+  font-size: 22px;
+  color: #2f6b47;
+}
+
+/* ---------- Peu (Flexbox) ---------- */
+.peu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 40px;
+  color: #ffffff;
+  background-color: #333333;
+}
+
+/* ---------- Tauleta: 2 columnes ---------- */
+@media (max-width: 900px) {
+  .targetes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Mòbil: 1 columna ---------- */
+@media (max-width: 600px) {
+  .capcalera {
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    height: auto;
+    padding: 20px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .banner {
+    padding: 40px 20px;
+  }
+
+  .banner h1 {
+    font-size: 30px;
+  }
+
+  .banner p {
+    font-size: 18px;
+  }
+
+  .targetes {
+    grid-template-columns: 1fr;
+  }
+
+  .peu {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+}
